@@ -75,14 +75,12 @@
 ## 最近更新
 
 <!-- recent-activity:start -->
-- [dlut-nihongo-quiz](https://github.com/tianxingleo/dlut-nihongo-quiz) · 最近一次提交于 2026-11-23
-  - `拉开首页续刷按钮与说明的间距`
+- [dlut-nihongo-quiz](https://github.com/tianxingleo/dlut-nihongo-quiz) · 最近一次提交于 2026-11-29
+  - `Add Japanese quiz content and improve quiz experience`
 - [sticks3-visual-novels](https://github.com/tianxingleo/sticks3-visual-novels) · 最近一次提交于 2026-11-22
   - `补充编译指南与 StickS3 真机照片`
 - [dafeiyu4esp32](https://github.com/tianxingleo/dafeiyu4esp32) · 最近一次提交于 2026-11-22
   - `补充安装指南与三张设备实拍`
-- [tianxingleo.github.io](https://github.com/tianxingleo/tianxingleo.github.io) · 最近一次提交于 2026-10-19
-  - `Site updated: 2026-10-19 17:39:58`
 <!-- recent-activity:end -->
 
 ## GitHub Snapshot
