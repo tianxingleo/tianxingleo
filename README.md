@@ -73,12 +73,10 @@ I enjoy building things that people can actually use — from a small web idea s
 ## Recent Updates
 
 <!-- recent-activity:start -->
-- [dlut-nihongo-quiz](https://github.com/tianxingleo/dlut-nihongo-quiz) · latest commit on 2026-11-29
-  - `Add Japanese quiz content and improve quiz experience`
+- [dlut-nihongo-quiz](https://github.com/tianxingleo/dlut-nihongo-quiz) · latest commit on 2026-12-01
+  - `feat(data): 添加日语三第 44～46 课单词表与单词题整理`
 - [sticks3-visual-novels](https://github.com/tianxingleo/sticks3-visual-novels) · latest commit on 2026-11-22
   - `补充编译指南与 StickS3 真机照片`
-- [dafeiyu4esp32](https://github.com/tianxingleo/dafeiyu4esp32) · latest commit on 2026-11-22
-  - `补充安装指南与三张设备实拍`
 <!-- recent-activity:end -->
 
 ## GitHub Snapshot
