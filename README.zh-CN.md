@@ -75,10 +75,8 @@
 ## 最近更新
 
 <!-- recent-activity:start -->
-- [dlut-nihongo-quiz](https://github.com/tianxingleo/dlut-nihongo-quiz) · 最近一次提交于 2026-12-02
-  - `feat: 新增日语三第44-46课题库并更新解析脚本`
-- [sticks3-visual-novels](https://github.com/tianxingleo/sticks3-visual-novels) · 最近一次提交于 2026-11-22
-  - `补充编译指南与 StickS3 真机照片`
+- [dlut-nihongo-quiz](https://github.com/tianxingleo/dlut-nihongo-quiz) · 最近一次提交于 2026-12-04
+  - `refactor: 移除自编日语3期末语法题库，改用各题组范围筛选`
 <!-- recent-activity:end -->
 
 ## GitHub Snapshot
