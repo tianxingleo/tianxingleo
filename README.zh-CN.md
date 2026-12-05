@@ -75,8 +75,10 @@
 ## 最近更新
 
 <!-- recent-activity:start -->
-- [dlut-nihongo-quiz](https://github.com/tianxingleo/dlut-nihongo-quiz) · 最近一次提交于 2026-12-04
-  - `refactor: 移除自编日语3期末语法题库，改用各题组范围筛选`
+- [dlut-nihongo-quiz](https://github.com/tianxingleo/dlut-nihongo-quiz) · 最近一次提交于 2026-12-05
+  - `feat: 新增11门课程题库并扩充至45门课程`
+- [tianxingleo.github.io](https://github.com/tianxingleo/tianxingleo.github.io) · 最近一次提交于 2026-12-05
+  - `Site updated: 2026-12-05 21:38:53`
 <!-- recent-activity:end -->
 
 ## GitHub Snapshot
