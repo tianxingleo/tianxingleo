@@ -56,19 +56,24 @@ I enjoy building things that people can actually use — from a small web idea s
   <a href="https://github.com/tianxingleo/dlut-nihongo-quiz">Repository</a>
 </td>
 <td width="50%" valign="top">
-  <strong><a href="https://github.com/tianxingleo/Supercore-Site-Pro">Supercore Site Pro</a></strong><br />
-  An enterprise website exploring Swiss-inspired design, 3D visualisation and AI-powered semantic search.<br /><br />
-  <img src="https://img.shields.io/github/stars/tianxingleo/Supercore-Site-Pro?style=flat-square&color=2563eb" alt="Supercore-Site-Pro stars" /> <img src="https://img.shields.io/github/last-commit/tianxingleo/Supercore-Site-Pro?style=flat-square&color=0f172a" alt="Supercore-Site-Pro last commit" /> <img src="https://img.shields.io/badge/language-Vue-1d4ed8?style=flat-square" alt="Supercore-Site-Pro language" /><br /><br />
-  <a href="https://github.com/tianxingleo/Supercore-Site-Pro">Repository</a> · <a href="https://supercore.hk">Website</a>
+  <strong><a href="https://github.com/tianxingleo/school-runing-dut">Campus Run Simulator</a></strong><br />
+  A one-click simulator for the campus run at DLUT. A Python + tkinter desktop app drives an Android emulator's GPS along a calibrated 400 m track, with smooth pacing, GPS jitter and resume from the last position.<br /><br />
+  <img src="https://img.shields.io/github/stars/tianxingleo/school-runing-dut?style=flat-square&color=2563eb" alt="school-runing-dut stars" /> <img src="https://img.shields.io/github/last-commit/tianxingleo/school-runing-dut?style=flat-square&color=0f172a" alt="school-runing-dut last commit" /> <img src="https://img.shields.io/badge/language-Python-1d4ed8?style=flat-square" alt="school-runing-dut language" /><br /><br />
+  <a href="https://github.com/tianxingleo/school-runing-dut">Repository</a>
 </td>
 </tr>
 </table>
 <!-- featured-projects:end -->
 
-## Notes from the journey
+## Recent Notes
 
-- [How ACGTI reached millions of views](https://tianxingleo.top/posts/9bcf27f17565/) — building quickly, iterating in public, and learning from real users.
-- [All blog posts](https://tianxingleo.top/archives/) — coding, research, course notes and the occasional detour.
+<!-- recent-notes:start -->
+- [当UU远程收费之后：我用EasyTier+Sunshine+Moonlight给宿舍/工位电脑、鸿蒙平板和GPU服务器搭建了一套免费跨网远控](https://tianxingleo.top/posts/easytier-sunshine-moonlight-remote-desktop/) · 2026-12-05
+- [第二十届软创大赛题目解析](https://tianxingleo.top/posts/b357f6be4096/) · 2026-11-04
+- [TIC第二节例会：1小时，0代码，做出你的个人博客静态网站](https://tianxingleo.top/posts/tic-meeting-2-hexo-blog-guide/) · 2026-10-16
+- [Metapi统一AI网关部署全记录：从WSL2到Cloudflare Tunnel的完整配置与踩坑](https://tianxingleo.top/posts/047ec04c09e7/) · 2026-05-02
+- [【复盘】从一晚上一米工位到3天400w+浏览量的网站，我做了什么](https://tianxingleo.top/posts/9bcf27f17565/) · 2026-04-12
+<!-- recent-notes:end -->
 
 ## Recent Updates
 
@@ -103,10 +108,6 @@ I enjoy building things that people can actually use — from a small web idea s
 </p>
 
 ## Tech Focus
-
-- **Languages**: Python, C++, TypeScript, JavaScript, HTML/CSS
-- **Tools and Frameworks**: Vue, Flutter, Git, GitHub Actions, VS Code, PyCharm
-- **Current Interests**: AI systems, 3D vision, multimodal retrieval, world models, and product-oriented open source
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,vue,flutter,git,github,vscode&theme=dark" alt="Skill icons" />

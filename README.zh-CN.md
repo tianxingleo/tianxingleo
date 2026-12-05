@@ -58,19 +58,24 @@
   <a href="https://github.com/tianxingleo/dlut-nihongo-quiz">仓库</a>
 </td>
 <td width="50%" valign="top">
-  <strong><a href="https://github.com/tianxingleo/Supercore-Site-Pro">Supercore Site Pro</a></strong><br />
-  融合瑞士国际主义设计、3D 可视化和 AI 语义搜索的企业网站项目。<br /><br />
-  <img src="https://img.shields.io/github/stars/tianxingleo/Supercore-Site-Pro?style=flat-square&color=2563eb" alt="Supercore-Site-Pro stars" /> <img src="https://img.shields.io/github/last-commit/tianxingleo/Supercore-Site-Pro?style=flat-square&color=0f172a" alt="Supercore-Site-Pro last commit" /> <img src="https://img.shields.io/badge/language-Vue-1d4ed8?style=flat-square" alt="Supercore-Site-Pro language" /><br /><br />
-  <a href="https://github.com/tianxingleo/Supercore-Site-Pro">仓库</a> · <a href="https://supercore.hk">网站</a>
+  <strong><a href="https://github.com/tianxingleo/school-runing-dut">校园跑模拟器</a></strong><br />
+  面向大连理工大学开发区校区校园跑的一键模拟器。基于 Python + tkinter 的桌面程序，通过安卓模拟器的定位接口沿修正后的 400 米跑道逐点模拟轨迹，支持平滑配速、GPS 抖动与断点续跑。<br /><br />
+  <img src="https://img.shields.io/github/stars/tianxingleo/school-runing-dut?style=flat-square&color=2563eb" alt="school-runing-dut stars" /> <img src="https://img.shields.io/github/last-commit/tianxingleo/school-runing-dut?style=flat-square&color=0f172a" alt="school-runing-dut last commit" /> <img src="https://img.shields.io/badge/language-Python-1d4ed8?style=flat-square" alt="school-runing-dut language" /><br /><br />
+  <a href="https://github.com/tianxingleo/school-runing-dut">仓库</a>
 </td>
 </tr>
 </table>
 <!-- featured-projects:end -->
 
-## 写过的东西
+## 近期笔记
 
-- [ACGTI：一个网站从想法到数百万浏览的复盘](https://tianxingleo.top/posts/9bcf27f17565/)——关于开发、设计、传播和真实用户反馈。
-- [博客文章归档](https://tianxingleo.top/archives/)——科研记录、技术折腾、学习笔记，以及生活里的小事。
+<!-- recent-notes:start -->
+- [当UU远程收费之后：我用EasyTier+Sunshine+Moonlight给宿舍/工位电脑、鸿蒙平板和GPU服务器搭建了一套免费跨网远控](https://tianxingleo.top/posts/easytier-sunshine-moonlight-remote-desktop/) · 2026-12-05
+- [第二十届软创大赛题目解析](https://tianxingleo.top/posts/b357f6be4096/) · 2026-11-04
+- [TIC第二节例会：1小时，0代码，做出你的个人博客静态网站](https://tianxingleo.top/posts/tic-meeting-2-hexo-blog-guide/) · 2026-10-16
+- [Metapi统一AI网关部署全记录：从WSL2到Cloudflare Tunnel的完整配置与踩坑](https://tianxingleo.top/posts/047ec04c09e7/) · 2026-05-02
+- [【复盘】从一晚上一米工位到3天400w+浏览量的网站，我做了什么](https://tianxingleo.top/posts/9bcf27f17565/) · 2026-04-12
+<!-- recent-notes:end -->
 
 ## 最近更新
 
@@ -105,10 +110,6 @@
 </p>
 
 ## 技术关注
-
-- **语言**：Python、C++、TypeScript、JavaScript、HTML/CSS
-- **工具与框架**：Vue、Flutter、Git、GitHub Actions、VS Code、PyCharm
-- **持续关注**：AI 系统、3D 视觉、多模态检索、世界模型、产品型开源项目
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,cpp,ts,js,vue,flutter,git,github,vscode&theme=dark" alt="Skill icons" />

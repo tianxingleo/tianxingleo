@@ -3,12 +3,16 @@ import json
 import os
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 
 OWNER = "tianxingleo"
 ROOT = Path(__file__).resolve().parents[1]
 SITE_URL = "https://tianxingleo.top"
+RSS_URL = f"{SITE_URL}/atom.xml"
+SITE_TZ = dt.timezone(dt.timedelta(hours=8))  # the blog renders dates in Asia/Shanghai
+ATOM = "{http://www.w3.org/2005/Atom}"
 
 FEATURED_REPOS = [
     {
@@ -36,16 +40,17 @@ FEATURED_REPOS = [
         "links": [],
     },
     {
-        "name": "Supercore-Site-Pro",
-        "title_en": "Supercore Site Pro",
-        "title_zh": "Supercore Site Pro",
-        "desc_en": "An enterprise website exploring Swiss-inspired design, 3D visualisation and AI-powered semantic search.",
-        "desc_zh": "融合瑞士国际主义设计、3D 可视化和 AI 语义搜索的企业网站项目。",
-        "links": [["Website","https://supercore.hk"]],
+        "name": "school-runing-dut",
+        "title_en": "Campus Run Simulator",
+        "title_zh": "校园跑模拟器",
+        "desc_en": "A one-click simulator for the campus run at DLUT. A Python + tkinter desktop app drives an Android emulator's GPS along a calibrated 400 m track, with smooth pacing, GPS jitter and resume from the last position.",
+        "desc_zh": "面向大连理工大学开发区校区校园跑的一键模拟器。基于 Python + tkinter 的桌面程序，通过安卓模拟器的定位接口沿修正后的 400 米跑道逐点模拟轨迹，支持平滑配速、GPS 抖动与断点续跑。",
+        "links": [],
     },
 ]
 
 RECENT_LIMIT = 5
+NOTES_LIMIT = 5
 
 def gh_get(url: str, token: str | None):
     req = urllib.request.Request(
@@ -164,6 +169,33 @@ def generate_recent_section(repos: list[dict], lang: str) -> str:
     return "\n".join(items)
 
 
+def fetch_recent_notes() -> list[dict]:
+    req = urllib.request.Request(RSS_URL, headers={"User-Agent": "Codex-Profile-Generator"})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        feed = ET.fromstring(resp.read())
+
+    notes = []
+    for entry in feed.iter(f"{ATOM}entry"):
+        link = entry.find(f"{ATOM}link")
+        title = " ".join(entry.findtext(f"{ATOM}title", "").split())
+        if not title or link is None or not link.get("href"):
+            continue
+        notes.append({"title": title, "url": link.get("href"), "date": entry.findtext(f"{ATOM}published", "")})
+    if not notes:
+        raise ValueError(f"No entries found in {RSS_URL}")
+    return notes[:NOTES_LIMIT]
+
+
+def generate_notes_section(notes: list[dict]) -> str:
+    items = []
+    for note in notes:
+        published = dt.datetime.fromisoformat(note["date"].replace("Z", "+00:00")).astimezone(SITE_TZ).strftime("%Y-%m-%d")
+        title = note["title"].replace("[", "\\[").replace("]", "\\]")
+        items.append(f'- [{title}]({note["url"]}) · {published}')
+
+    return "\n".join(items)
+
+
 def replace_between(text: str, marker: str, content: str) -> str:
     start = f"<!-- {marker}:start -->"
     end = f"<!-- {marker}:end -->"
@@ -181,10 +213,11 @@ def read_existing_section(path: Path, marker: str) -> str:
     return existing.strip()
 
 
-def update_file(path: Path, featured: str, recent: str):
+def update_file(path: Path, featured: str, recent: str, notes: str):
     text = path.read_text(encoding="utf-8")
     text = replace_between(text, "featured-projects", featured)
     text = replace_between(text, "recent-activity", recent)
+    text = replace_between(text, "recent-notes", notes)
     path.write_text(text, encoding="utf-8")
 
 
@@ -204,8 +237,14 @@ def main():
         recent_en = read_existing_section(readme_en, "recent-activity")
         recent_zh = read_existing_section(readme_zh, "recent-activity")
 
-    update_file(readme_en, featured_en, recent_en)
-    update_file(readme_zh, featured_zh, recent_zh)
+    try:
+        notes_en = notes_zh = generate_notes_section(fetch_recent_notes())
+    except Exception:
+        notes_en = read_existing_section(readme_en, "recent-notes")
+        notes_zh = read_existing_section(readme_zh, "recent-notes")
+
+    update_file(readme_en, featured_en, recent_en, notes_en)
+    update_file(readme_zh, featured_zh, recent_zh, notes_zh)
 
 
 if __name__ == "__main__":
