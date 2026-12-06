@@ -78,8 +78,8 @@ I enjoy building things that people can actually use — from a small web idea s
 ## Recent Updates
 
 <!-- recent-activity:start -->
-- [dlut-nihongo-quiz](https://github.com/tianxingleo/dlut-nihongo-quiz) · latest commit on 2026-12-05
-  - `feat: 新增11门课程题库并扩充至45门课程`
+- [dlut-nihongo-quiz](https://github.com/tianxingleo/dlut-nihongo-quiz) · latest commit on 2026-12-06
+  - `docs: 课程对照表与README同步到77门118库`
 - [tianxingleo.github.io](https://github.com/tianxingleo/tianxingleo.github.io) · latest commit on 2026-12-05
   - `Site updated: 2026-12-05 21:38:53`
 <!-- recent-activity:end -->
