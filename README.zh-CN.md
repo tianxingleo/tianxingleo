@@ -54,7 +54,7 @@
 <td width="50%" valign="top">
   <strong><a href="https://github.com/tianxingleo/dlut-nihongo-quiz">大工多学科复习题库</a></strong><br />
   面向日语及多门大学课程的练习工具，收录 6000+ 道题，使用 Vue 3、Vite 与浏览器本地存储。<br /><br />
-  <img src="https://img.shields.io/github/stars/tianxingleo/dlut-nihongo-quiz?style=flat-square&color=2563eb" alt="dlut-nihongo-quiz stars" /> <img src="https://img.shields.io/github/last-commit/tianxingleo/dlut-nihongo-quiz?style=flat-square&color=0f172a" alt="dlut-nihongo-quiz last commit" /> <img src="https://img.shields.io/badge/language-Python-1d4ed8?style=flat-square" alt="dlut-nihongo-quiz language" /><br /><br />
+  <img src="https://img.shields.io/github/stars/tianxingleo/dlut-nihongo-quiz?style=flat-square&color=2563eb" alt="dlut-nihongo-quiz stars" /> <img src="https://img.shields.io/github/last-commit/tianxingleo/dlut-nihongo-quiz?style=flat-square&color=0f172a" alt="dlut-nihongo-quiz last commit" /> <img src="https://img.shields.io/badge/language-TypeScript-1d4ed8?style=flat-square" alt="dlut-nihongo-quiz language" /><br /><br />
   <a href="https://github.com/tianxingleo/dlut-nihongo-quiz">仓库</a>
 </td>
 <td width="50%" valign="top">
@@ -81,9 +81,7 @@
 
 <!-- recent-activity:start -->
 - [dlut-nihongo-quiz](https://github.com/tianxingleo/dlut-nihongo-quiz) · 最近一次提交于 2026-12-06
-  - `docs: 课程对照表与README同步到77门118库`
-- [tianxingleo.github.io](https://github.com/tianxingleo/tianxingleo.github.io) · 最近一次提交于 2026-12-05
-  - `Site updated: 2026-12-05 21:38:53`
+  - `feat(settings): 移除题库信息，同步区加配置教程（版本号移入关于）`
 <!-- recent-activity:end -->
 
 ## GitHub Snapshot

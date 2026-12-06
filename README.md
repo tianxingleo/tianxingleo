@@ -52,7 +52,7 @@ I enjoy building things that people can actually use — from a small web idea s
 <td width="50%" valign="top">
   <strong><a href="https://github.com/tianxingleo/dlut-nihongo-quiz">DLUT Study Quiz</a></strong><br />
   A browser-based study tool with 6,000+ questions spanning Japanese and university courses. Built with Vue 3, Vite and local storage.<br /><br />
-  <img src="https://img.shields.io/github/stars/tianxingleo/dlut-nihongo-quiz?style=flat-square&color=2563eb" alt="dlut-nihongo-quiz stars" /> <img src="https://img.shields.io/github/last-commit/tianxingleo/dlut-nihongo-quiz?style=flat-square&color=0f172a" alt="dlut-nihongo-quiz last commit" /> <img src="https://img.shields.io/badge/language-Python-1d4ed8?style=flat-square" alt="dlut-nihongo-quiz language" /><br /><br />
+  <img src="https://img.shields.io/github/stars/tianxingleo/dlut-nihongo-quiz?style=flat-square&color=2563eb" alt="dlut-nihongo-quiz stars" /> <img src="https://img.shields.io/github/last-commit/tianxingleo/dlut-nihongo-quiz?style=flat-square&color=0f172a" alt="dlut-nihongo-quiz last commit" /> <img src="https://img.shields.io/badge/language-TypeScript-1d4ed8?style=flat-square" alt="dlut-nihongo-quiz language" /><br /><br />
   <a href="https://github.com/tianxingleo/dlut-nihongo-quiz">Repository</a>
 </td>
 <td width="50%" valign="top">
@@ -79,9 +79,7 @@ I enjoy building things that people can actually use — from a small web idea s
 
 <!-- recent-activity:start -->
 - [dlut-nihongo-quiz](https://github.com/tianxingleo/dlut-nihongo-quiz) · latest commit on 2026-12-06
-  - `docs: 课程对照表与README同步到77门118库`
-- [tianxingleo.github.io](https://github.com/tianxingleo/tianxingleo.github.io) · latest commit on 2026-12-05
-  - `Site updated: 2026-12-05 21:38:53`
+  - `feat(settings): 移除题库信息，同步区加配置教程（版本号移入关于）`
 <!-- recent-activity:end -->
 
 ## GitHub Snapshot
