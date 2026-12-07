@@ -78,8 +78,8 @@ I enjoy building things that people can actually use — from a small web idea s
 ## Recent Updates
 
 <!-- recent-activity:start -->
-- [dlut-nihongo-quiz](https://github.com/tianxingleo/dlut-nihongo-quiz) · latest commit on 2026-12-06
-  - `feat(settings): 移除题库信息，同步区加配置教程（版本号移入关于）`
+- [dlut-nihongo-quiz](https://github.com/tianxingleo/dlut-nihongo-quiz) · latest commit on 2026-12-07
+  - `fix(copy): 移除题单描述中的内部校对字样`
 <!-- recent-activity:end -->
 
 ## GitHub Snapshot
